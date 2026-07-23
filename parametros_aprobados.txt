@@ -1,0 +1,12 @@
+--- REPORTE DE PRUEBAS ESTADÍSTICAS ---
+PARÁMETROS QUE PASAN TODAS LAS PRUEBAS:
+Semilla (X0): 12345
+Constante (a): 1664525
+Constante (c): 1013904223
+Módulo (M): 4294967296
+
+--- RESULTADOS ---
+Promedios : PASA (Z = 0.6587)
+Frecuencias: PASA (Chi2 = 4.3100)
+Corridas : PASA (Z = -0.3291)
+Póquer : PASA (Chi2 = 6.4215)
